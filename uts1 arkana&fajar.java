@@ -1,7 +1,7 @@
 package utspemrog;
 
 import java.util.Scanner;
-public class uts1 {
+public class uts1 arkana&fajar {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("=========================================");
